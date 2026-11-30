@@ -145,15 +145,12 @@ http://173.208.212.130:8181/720p/zjws.m3u8
 http://139.227.221.147:9901/tsfile/live/0124_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/旅游卫视.png" group-title="卫视频道",旅游卫视
 http://139.227.221.147:9901/tsfile/live/0114_1.m3u8?key=txiptv
-
 #EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/翡翠台A.png" group-title="香港频道",翡翠台
 https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-name="明珠台" tvg-name="明珠台" tvg-logo="https://upload.112114.xyz/logo/%E6%98%8E%E7%8F%A0%E5%8F%B01.png" group-title="香港频道",明珠台
 http://cdn10.123.rr.kg/163189/mzt/
 #EXTINF:-1 tvg-name="TVBPlus" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/TVBPLUS1.png" group-title="香港频道",TVBPlus
 https://cdn3.indevs.in/stream/tvb/tvbp/
-#EXTINF:-1 tvg-name="TVBS亚洲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/TVBS亚洲1.png" group-title="香港频道",TVBS亚洲
-http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-name="TVB星河" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/TVB星河1.png" group-title="香港频道",TVB星河
 https://cdn3.indevs.in/stream/live/tvbxh/
 #EXTINF:-1 tvg-name="天映频道"  tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视3台1.png" group-title="香港频道",天映频道
@@ -309,10 +306,6 @@ https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i9yul1lyegl6e-ssai-prd/6d07fe2a_003a_4879_acfc_44e3c3c10f03/hls/playlist.m3u8?tvN Movies
 #EXTINF:-1 tvg-name="纬来体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/纬来体育1.png" group-title="体育频道",纬来体育
 https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
-#EXTINF:-1 tvg-name="纬来体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/纬来体育1.png" group-title="体育频道",纬来体育
-rtmp://f13h.mine.nu/sat/tv721
-#EXTINF:-1 tvg-name="getwin sport" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视1台1.png" group-title="体育频道",getwin sport
-http://iptv.4666888.xyz/iptv2A.php?id=6
 #EXTINF:-1 tvg-name="Big3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视2台1.png" group-title="体育频道",Big3
 https://huyazhibo.de5.net/?id=30847442
 #EXTINF:-1 tvg-name="棒球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视3台1.png" group-title="体育频道",棒球
@@ -357,8 +350,6 @@ https://huyazhibo.de5.net/?id=30020978
 https://huyazhibo.de5.net/?id=20753449
 #EXTINF:-1 tvg-name="足球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视3台1.png" group-title="体育频道",足球
 https://huyazhibo.de5.net/?id=19197411
-#EXTINF:-1 tvg-name="ELTV生活英语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/CN卡通1.png" group-title="少儿节目",ELTV生活英语
-http://iptv.4666888.xyz/iptv2A.php?id=58
 #EXTINF:-1 tvg-name="Banijay Mr Bean Animé" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/HOY761.png" group-title="少儿节目",Banijay Mr Bean Animé
 https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-name="Camp Spoopy" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/HOY771.png" group-title="少儿节目",Camp Spoopy
@@ -453,3 +444,11 @@ https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
 https://server.zillarbarta.com/zbcatun/video.m3u8
 #EXTINF:-1 tvg-name="Zoo Moo" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/IPTV动画1.png" group-title="少儿节目",Zoo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="4K视频" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视1台1.png" group-title="音乐mv",4K视频
+http://xjj1.716888.xyz/fenlei/4k/4k.php
+#EXTINF:-1 tvg-name="DJ舞曲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视2台1.png" group-title="音乐mv",DJ舞曲
+http://xjj1.716888.xyz/fenlei/djxjj/dj1.php
+#EXTINF:-1 tvg-name="model" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视3台1.png" group-title="音乐mv",model
+https://huyazhibo.de5.net/?id=18501378
+#EXTINF:-1 tvg-name="网络热曲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视4台1.png" group-title="音乐mv",网络热曲
+https://188sp.711888.xyz/188/video.php
