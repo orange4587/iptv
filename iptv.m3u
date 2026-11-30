@@ -160,10 +160,6 @@ https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i9yul1lyegl6e-ssai-prd/6d07fe2a_003a_4879_acfc_44e3c3c10f03/hls/playlist.m3u8?tvN Movies
 #EXTINF:-1 tvg-name="纬来体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/纬来体育1.png" group-title="体育频道",纬来体育
 https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
-#EXTINF:-1 tvg-name="纬来体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/纬来体育1.png" group-title="体育频道",纬来体育
-rtmp://f13h.mine.nu/sat/tv721
-#EXTINF:-1 tvg-name="getwin sport" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视1台1.png" group-title="体育频道",getwin sport
-http://iptv.4666888.xyz/iptv2A.php?id=6
 #EXTINF:-1 tvg-name="Big3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视2台1.png" group-title="体育频道",Big3
 https://huyazhibo.de5.net/?id=30847442
 #EXTINF:-1 tvg-name="棒球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视3台1.png" group-title="体育频道",棒球
