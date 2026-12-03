@@ -145,17 +145,10 @@ http://173.208.212.130:8181/720p/zjws.m3u8
 http://139.227.221.147:9901/tsfile/live/0124_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/旅游卫视.png" group-title="卫视频道",旅游卫视
 http://139.227.221.147:9901/tsfile/live/0114_1.m3u8?key=txiptv
-#EXTM3U url-tvg="https://gh-proxy.org/https://github.com/sggc/SD-EPG/raw/main/EPG/sggc.xml.gz" x-tvg-url="https://gh-proxy.org/https://github.com/sggc/SD-EPG/raw/main/EPG/sggc.xml.gz"
-#EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/翡翠台A.png" group-title="香港频道",翡翠台
-https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/翡翠台A.png" group-title="香港频道",翡翠台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/翡翠台A.png" group-title="香港频道",翡翠台
-http://gd.wsd.gd.cn:1698/hls/92/index.m3u8
-#EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/翡翠台A.png" group-title="香港频道",翡翠台
-http://211.97.63.3:3443/hls/541/index.m3u8
-#EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/翡翠台A.png" group-title="香港频道",翡翠台
-http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-name="凤凰香港" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/凤凰卫视香港1.png" group-title="香港频道",凤凰香港
 http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/凤凰中文1.png" group-title="香港频道",凤凰中文
