@@ -1,0 +1,319 @@
+#EXTM3U url-tvg="https://gh-proxy.org/https://gh-proxy.com/https://github.com/sggc/SD-EPG/raw/main/EPG/sggc.xml.gz
+#EXTINF:-1 group-title="央视频道",CCTV1
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.74:7980
+#EXTINF:-1 group-title="央视频道",CCTV2
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.132:7980
+#EXTINF:-1 group-title="央视频道",CCTV3
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.142:7980
+#EXTINF:-1 group-title="央视频道",CCTV4
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.176:7980
+#EXTINF:-1 group-title="央视频道",CCTV5
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.143:7980
+#EXTINF:-1 group-title="央视频道",CCTV5+
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.73:7980
+#EXTINF:-1 group-title="央视频道",CCTV6
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.144:7980
+#EXTINF:-1 group-title="央视频道",CCTV7
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.127:7980
+#EXTINF:-1 group-title="央视频道",CCTV8
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.137:7980
+#EXTINF:-1 group-title="央视频道",CCTV9
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.131:7980
+#EXTINF:-1 group-title="央视频道",CCTV10
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.130:7980
+#EXTINF:-1 group-title="央视频道",CCTV11
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.218:7980
+#EXTINF:-1 group-title="央视频道",CCTV12
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.129:7980
+#EXTINF:-1 group-title="央视频道",CCTV13
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.219:7980
+#EXTINF:-1 group-title="央视频道",CCTV14
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.128:7980
+#EXTINF:-1 group-title="央视频道",CCTV15
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.220:7980
+#EXTINF:-1 group-title="央视频道",CCTV17
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.179:7980
+#EXTINF:-1 group-title="央视频道",CETV1
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.186:7980
+#EXTINF:-1 group-title="央视频道",CETV4
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.182:7980
+#EXTINF:-1 group-title="央视频道",CHC影迷电影
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.230:7980
+#EXTINF:-1 group-title="央视频道",CHC家庭影院
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.228:7980
+#EXTINF:-1 group-title="央视频道",CHC动作电影
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.229:7980
+#EXTINF:-1 group-title="央视频道",中学生
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.184:7980
+#EXTINF:-1 group-title="央视频道",法治天地
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.240:7980
+#EXTINF:-1 group-title="央视频道",游戏风云
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.237:7980
+#EXTINF:-1 group-title="央视频道",快乐垂钓
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.213:7980
+#EXTINF:-1 group-title="央视频道",生活时尚
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.241:7980
+#EXTINF:-1 group-title="央视频道",中国交通
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.125:7980
+#EXTINF:-1 group-title="央视频道",优优宝贝
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.126:7980
+#EXTINF:-1 group-title="央视频道",动漫秀场
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.236:7980
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.183:7980
+#EXTINF:-1 group-title="央视频道",都市剧场
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.235:7980
+#EXTINF:-1 group-title="央视频道",欢笑剧场
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.234:7980
+#EXTINF:-1 group-title="央视频道",求索记录
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.232:7980
+#EXTINF:-1 group-title="央视频道",精彩影视
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.231:7980
+#EXTINF:-1 group-title="央视频道",IPTV8+
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.54:7980
+#EXTINF:-1 group-title="央视频道",IPTV相声小品
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.56:7980
+#EXTINF:-1 group-title="央视频道",IPTV野外
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.57:7980
+#EXTINF:-1 group-title="央视频道",光影
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.162:7980
+#EXTINF:-1 group-title="央视频道",军事
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.154:7980
+#EXTINF:-1 group-title="央视频道",军旅剧场
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.146:7980
+#EXTINF:-1 group-title="央视频道",动作影院
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.170:7980
+#EXTINF:-1 group-title="央视频道",动画
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.158:7980
+#EXTINF:-1 group-title="央视频道",古装剧场
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.147:7980
+#EXTINF:-1 group-title="央视频道",台球
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.163:7980
+#EXTINF:-1 group-title="央视频道",喜剧影院
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.169:7980
+#EXTINF:-1 group-title="央视频道",地理
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.149:7980
+#EXTINF:-1 group-title="央视频道",城市剧场
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.145:7980
+#EXTINF:-1 group-title="央视频道",好学生
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.159:7980
+#EXTINF:-1 group-title="央视频道",家庭影院
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.171:7980
+#EXTINF:-1 group-title="央视频道",星影
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.172:7980
+#EXTINF:-1 group-title="央视频道",武侠剧场
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.168:7980
+#EXTINF:-1 group-title="央视频道",武术
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.165:7980
+#EXTINF:-1 group-title="央视频道",热播剧场
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.47:7980
+#EXTINF:-1 group-title="央视频道",爱体育
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.53:7980
+#EXTINF:-1 group-title="央视频道",爱电影
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.50:7980
+#EXTINF:-1 group-title="央视频道",爱综艺
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.51:7980
+#EXTINF:-1 group-title="央视频道",精选
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.152:7980
+#EXTINF:-1 group-title="央视频道",经典电影
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.48:7980
+#EXTINF:-1 group-title="央视频道",美人
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.151:7980
+#EXTINF:-1 group-title="央视频道",美妆
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.150:7980
+#EXTINF:-1 group-title="央视频道",茶频道
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.233:7980
+#EXTINF:-1 group-title="央视频道",解密
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.153:7980
+#EXTINF:-1 group-title="央视频道",足球
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.167:7980
+#EXTINF:-1 group-title="央视频道",金色频道
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.239:7980
+#EXTINF:-1 group-title="央视频道",音乐现场
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.148:7980
+#EXTINF:-1 group-title="央视频道",高网
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.166:7980
+#EXTINF:-1 group-title="央视频道",魅力时尚
+#EXTGRP:央视频道
+http://123.146.222.141:8009/udp/225.0.4.49:7980
+#EXTINF:-1 group-title="4K频道",北京卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.122:7980
+#EXTINF:-1 group-title="4K频道",东方卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.103:7980
+#EXTINF:-1 group-title="4K频道",广东卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.102:7980
+#EXTINF:-1 group-title="4K频道",深圳卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.101:7980
+#EXTINF:-1 group-title="4K频道",湖南卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.107:7980
+#EXTINF:-1 group-title="4K频道",山东卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.106:7980
+#EXTINF:-1 group-title="4K频道",四川卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.108:7980
+#EXTINF:-1 group-title="4K频道",浙江卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.105:7980
+#EXTINF:-1 group-title="4K频道",江苏卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.104:7980
+#EXTINF:-1 group-title="4K频道",辽宁卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.115:7980
+#EXTINF:-1 group-title="4K频道",江西卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.117:7980
+#EXTINF:-1 group-title="4K频道",天津卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.118:7980
+#EXTINF:-1 group-title="4K频道",重庆卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.116:7980
+#EXTINF:-1 group-title="4K频道",贵州卫视4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.114:7980
+#EXTINF:-1 group-title="4K频道",爱上4K
+#EXTGRP:4K频道
+http://123.146.222.141:8009/udp/225.0.4.226:7980
+#EXTINF:-1 group-title="卫视频道",江苏卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.79:7980
+#EXTINF:-1 group-title="卫视频道",浙江卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.81:7980
+#EXTINF:-1 group-title="卫视频道",重庆卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.187:7980
+#EXTINF:-1 group-title="卫视频道",东方卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.80:7980
+#EXTINF:-1 group-title="卫视频道",深圳卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.202:7980
+#EXTINF:-1 group-title="卫视频道",北京卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.78:7980
+#EXTINF:-1 group-title="卫视频道",山东卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.199:7980
+#EXTINF:-1 group-title="卫视频道",天津卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.82:7980
+#EXTINF:-1 group-title="卫视频道",贵州卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.175:7980
+#EXTINF:-1 group-title="卫视频道",四川卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.204:7980
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.201:7980
+#EXTINF:-1 group-title="卫视频道",安徽卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.133:7980
+#EXTINF:-1 group-title="卫视频道",江西卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.203:7980
+#EXTINF:-1 group-title="卫视频道",湖北卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.217:7980
+#EXTINF:-1 group-title="卫视频道",东南卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.200:7980
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.98:7980
+#EXTINF:-1 group-title="卫视频道",湖南卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.75:7980
+#EXTINF:-1 group-title="卫视频道",广东卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.84:7980
+#EXTINF:-1 group-title="卫视频道",河北卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.174:7980
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.181:7980
+#EXTINF:-1 group-title="卫视频道",新疆卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.60:7980
+#EXTINF:-1 group-title="卫视频道",西藏卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.67:7980
+#EXTINF:-1 group-title="卫视频道",兵团卫视
+#EXTGRP:卫视频道
+http://123.146.222.141:8009/udp/225.0.4.72:7980
+#EXTINF:-1 group-title="卫视频道",山东教育卫视
