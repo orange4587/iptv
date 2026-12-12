@@ -173,6 +173,182 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",云南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV1 综合HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV1.png" group-title="央卫备用",CCTV1 综合HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476879.m3u8
+#EXTINF:-1 tvg-name="CCTV2 财经HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png" group-title="央卫备用",CCTV2 财经HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476881.m3u8
+#EXTINF:-1 tvg-name="CCTV3 综艺HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV3.png" group-title="央卫备用",CCTV3 综艺HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476883.m3u8
+#EXTINF:-1 tvg-name="CCTV4中文国际" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="央卫备用",CCTV4中文国际
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476884.m3u8
+#EXTINF:-1 tvg-name="CCTV5 体育HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png" group-title="央卫备用",CCTV5 体育HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476885.m3u8
+#EXTINF:-1 tvg-name="CCTV5+ 体育赛事HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5%2B.png" group-title="央卫备用",CCTV5+ 体育赛事HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476888.m3u8
+#EXTINF:-1 tvg-name="CCTV6 电影HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV6.png" group-title="央卫备用",CCTV6 电影HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476890.m3u8
+#EXTINF:-1 tvg-name="CCTV7 国防军事HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV7.png" group-title="央卫备用",CCTV7 国防军事HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476891.m3u8
+#EXTINF:-1 tvg-name="CCTV8 电视剧HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8.png" group-title="央卫备用",CCTV8 电视剧HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476892.m3u8
+#EXTINF:-1 tvg-name="CCTV9 纪录HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV9.png" group-title="央卫备用",CCTV9 纪录HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476893.m3u8
+#EXTINF:-1 tvg-name="CCTV10 科教HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV10.png" group-title="央卫备用",CCTV10 科教HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476896.m3u8
+#EXTINF:-1 tvg-name="CCTV11 戏曲HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV11.png" group-title="央卫备用",CCTV11 戏曲HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476897.m3u8
+#EXTINF:-1 tvg-name="CCTV12 社会与法HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV12.png" group-title="央卫备用",CCTV12 社会与法HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476898.m3u8
+#EXTINF:-1 tvg-name="CCTV13 新闻HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV13.png" group-title="央卫备用",CCTV13 新闻HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476899.m3u8
+#EXTINF:-1 tvg-name="CCTV14 少儿HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV14.png" group-title="央卫备用",CCTV14 少儿HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476900.m3u8
+#EXTINF:-1 tvg-name="CCTV15 音乐HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV15.png" group-title="央卫备用",CCTV15 音乐HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476901.m3u8
+#EXTINF:-1 tvg-name="CCTV16 奥林匹克HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV16.png" group-title="央卫备用",CCTV16 奥林匹克HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709272.m3u8
+#EXTINF:-1 tvg-name="CCTV17 农业农村HD" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png" group-title="央卫备用",CCTV17 农业农村HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708820.m3u8
+#EXTINF:-1 tvg-name="CCTV 4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="央卫备用",CCTV 4K
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708821.m3u8
+#EXTINF:-1 tvg-name="CCTV央视文化精品" group-title="央卫备用",CCTV央视文化精品
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708832.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",湖南卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476904.m3u8
+#EXTINF:-1 tvg-name="江西卫视" group-title="央卫备用",江西卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708831.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",辽宁卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708828.m3u8
+#EXTINF:-1 tvg-name="福建东南卫视" group-title="央卫备用",福建东南卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708823.m3u8
+#EXTINF:-1 tvg-name="海南卫视" group-title="央卫备用",海南卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
+#EXTINF:-1 tvg-name="云南卫视" group-title="央卫备用",云南卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="央卫备用",陕西卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708826.m3u8
+#EXTINF:-1 tvg-name="广西卫视" group-title="央卫备用",广西卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="央卫备用",大湾区卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708866.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央卫备用",安徽卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="央卫备用",内蒙古卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708827.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",山东卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708860.m3u8
+#EXTINF:-1 tvg-name="青海卫视" group-title="央卫备用",青海卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708825.m3u8
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",河南卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708871.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="央卫备用",黑龙江卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708854.m3u8
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",天津卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708872.m3u8
+#EXTINF:-1 tvg-name="山西卫视" group-title="央卫备用",山西卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708874.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" group-title="央卫备用",贵州卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708850.m3u8
+#EXTINF:-1 tvg-name="三沙卫视" group-title="央卫备用",三沙卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708833.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",吉林卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",江苏卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476906.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",浙江卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476909.m3u8
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",东方卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709068.m3u8
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",北京卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476912.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",深圳卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476913.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",广东卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476914.m3u8
+#EXTINF:-1 tvg-name="广东珠江" group-title="央卫备用",广东珠江
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476221.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",湖北卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476198.m3u8
+#EXTINF:-1 tvg-name="兵团卫视" group-title="央卫备用",兵团卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476943.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",四川卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476917.m3u8
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="央卫备用",河北卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476920.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="央卫备用",重庆卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476918.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" group-title="央卫备用",厦门卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708838.m3u8
+#EXTINF:-1 tvg-name="CCTV风云剧场" group-title="央卫备用",CCTV风云剧场
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708861.m3u8
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="央卫备用",CGTN纪录
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708849.m3u8
+#EXTINF:-1 tvg-name="岭南戏曲" group-title="央卫备用",岭南戏曲
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476950.m3u8
+#EXTINF:-1 tvg-name="四海钓鱼HD" group-title="央卫备用",四海钓鱼HD
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709005.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" group-title="央卫备用",海峡卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708978.m3u8
+#EXTINF:-1 tvg-name="CCTV风云足球" group-title="央卫备用",CCTV风云足球
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708859.m3u8
+#EXTINF:-1 tvg-name="CHC家庭影院" group-title="央卫备用",CHC家庭影院
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708867.m3u8
+#EXTINF:-1 tvg-name="CHC动作电影" group-title="央卫备用",CHC动作电影
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708869.m3u8
+#EXTINF:-1 tvg-name="CHC影迷电影" group-title="央卫备用",CHC影迷电影
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708870.m3u8
+#EXTINF:-1 tvg-name="CCTV兵器科技" group-title="央卫备用",CCTV兵器科技
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708856.m3u8
+#EXTINF:-1 tvg-name="CCTV央视台球" group-title="央卫备用",CCTV央视台球
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708855.m3u8
+#EXTINF:-1 tvg-name="劲爆体育" group-title="央卫备用",劲爆体育
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708830.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通" group-title="央卫备用",金鹰卡通
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708843.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" group-title="央卫备用",西藏卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708839.m3u8
+#EXTINF:-1 tvg-name="CCTV风云音乐" group-title="央卫备用",CCTV风云音乐
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708858.m3u8
+#EXTINF:-1 tvg-name="重温经典" group-title="央卫备用",重温经典
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708847.m3u8
+#EXTINF:-1 tvg-name="梨园频道" group-title="央卫备用",梨园频道
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708842.m3u8
+#EXTINF:-1 tvg-name="BRTV纪实科教" group-title="央卫备用",BRTV纪实科教
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708837.m3u8
+#EXTINF:-1 tvg-name="中国教育" group-title="央卫备用",中国教育
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708851.m3u8
+#EXTINF:-1 tvg-name="金鹰纪实" group-title="央卫备用",金鹰纪实
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708834.m3u8
+#EXTINF:-1 tvg-name="CCTV第一剧场" group-title="央卫备用",CCTV第一剧场
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708862.m3u8
+#EXTINF:-1 tvg-name="CCTV高尔夫网球" group-title="央卫备用",CCTV高尔夫网球
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708857.m3u8
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="央卫备用",卡酷少儿
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709570.m3u8
+#EXTINF:-1 tvg-name="早期教育" group-title="央卫备用",早期教育
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708970.m3u8
+#EXTINF:-1 tvg-name="武术世界" group-title="央卫备用",武术世界
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708969.m3u8
+#EXTINF:-1 tvg-name="求索记录" group-title="央卫备用",求索记录
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708975.m3u8
+#EXTINF:-1 tvg-name="文物宝库" group-title="央卫备用",文物宝库
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708841.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="央卫备用",甘肃卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709092.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="央卫备用",宁夏卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709093.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" group-title="央卫备用",新疆卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709094.m3u8
+#EXTINF:-1 tvg-name="CGTN 中国新闻" group-title="央卫备用",CGTN 中国新闻
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709495.m3u8
+#EXTINF:-1 tvg-name="CCTV-4 中文国际欧洲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="央卫备用",CCTV-4 中文国际欧洲
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709830.m3u8
+#EXTINF:-1 tvg-name="天元围棋" group-title="央卫备用",天元围棋
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709856.m3u8
+#EXTINF:-1 tvg-name="精彩影视" group-title="央卫备用",精彩影视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709855.m3u8
+#EXTINF:-1 tvg-name="CCTV女性时尚" group-title="央卫备用",CCTV女性时尚
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709968.m3u8
 #EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/翡翠台A.png" group-title="香港频道",翡翠台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/翡翠台A.png" group-title="香港频道",翡翠台
