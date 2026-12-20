@@ -33,18 +33,10 @@ http://167.88.62.43:64017/0.ts
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 tvg-name="TVBS Asia" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/TVBS亚洲1.png" group-title="台湾频道",TVBS Asia
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-name="纬来日本" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/纬来日本1.png" group-title="台湾频道",纬来日本
-rtmp://f13h.mine.nu/sat/tv771
-#EXTINF:-1 tvg-name="纬来育乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/纬来育乐1.png" group-title="台湾频道",纬来育乐
-rtmp://f13h.mine.nu/sat/tv701
-#EXTINF:-1 tvg-name="中视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/中视1.png" group-title="台湾频道",中视
-rtmp://f13h.mine.nu/sat/tv091
 #EXTINF:-1 tvg-name="中视经典" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视1台1.png" group-title="台湾频道",中视经典
 http://167.88.62.43:64008/0.ts
 #EXTINF:-1 tvg-name="中视箐采" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视2台1.png" group-title="台湾频道",中视箐采
 http://167.88.62.43:64009/0.ts
-#EXTINF:-1 tvg-name="东森超视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/东森超视1.png" group-title="台湾频道",东森超视
-rtmp://f13h.mine.nu/sat/tv331
 #EXTINF:-1 tvg-name="Dali TV" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视3台1.png" group-title="台湾频道",Dali TV
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 tvg-name="ABC News" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/HOY761.png" group-title="海外频道",ABC News
