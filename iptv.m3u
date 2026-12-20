@@ -29,16 +29,6 @@ rtmp://f13h.mine.nu/sat/tv581
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 #EXTINF:-1 tvg-name="美食星球" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视1台1.png" group-title="台湾频道",美食星球
 http://167.88.62.43:64017/0.ts
-#EXTINF:-1 tvg-name="台视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/公视台1.png" group-title="台湾频道",台视
-rtmp://f13h.mine.nu/sat/tv071
-#EXTINF:-1 tvg-name="民视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/民视第一台1.png" group-title="台湾频道",民视
-rtmp://f13h.mine.nu/sat/tv051
-#EXTINF:-1 tvg-name="华视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/华视1.png" group-title="台湾频道",华视
-rtmp://f13h.mine.nu/sat/tv111
-#EXTINF:-1 tvg-name="momo'tv" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视2台1.png" group-title="台湾频道",momo'tv
-rtmp://f13h.mine.nu/sat/tv761
-#EXTINF:-1 tvg-name="Pet Club TV" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视3台1.png" group-title="台湾频道",Pet Club TV
-https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="TITV" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视4台1.png" group-title="台湾频道",TITV
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 tvg-name="TVBS Asia" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/TVBS亚洲1.png" group-title="台湾频道",TVBS Asia
@@ -57,16 +47,6 @@ http://167.88.62.43:64009/0.ts
 rtmp://f13h.mine.nu/sat/tv331
 #EXTINF:-1 tvg-name="Dali TV" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视3台1.png" group-title="台湾频道",Dali TV
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 tvg-name="澳视卫星" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/澳视卫星1.png" group-title="澳门频道",澳视卫星
-http://cdn6.123.rr.kg/163189/as
-#EXTINF:-1 tvg-name="澳视澳门" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/澳视澳门1.png" group-title="澳门频道",澳视澳门
-http://cdn6.123.rr.kg/163189/asam
-#EXTINF:-1 tvg-name="澳门体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/澳门体育1.png" group-title="澳门频道",澳门体育
-http://cdn6.123.rr.kg/163189/amty
-#EXTINF:-1 tvg-name="澳门综艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/澳门综艺1.png" group-title="澳门频道",澳门综艺
-http://cdn6.123.rr.kg/163189/amzy
-#EXTINF:-1 tvg-name="澳门莲花" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/澳门莲花1.png" group-title="澳门频道",澳门莲花
-http://cdn6.123.rr.kg/163189/amlh
 #EXTINF:-1 tvg-name="ABC News" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/HOY761.png" group-title="海外频道",ABC News
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8
 #EXTINF:-1 tvg-name="CNA 亚洲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/HOY771.png" group-title="海外频道",CNA 亚洲
