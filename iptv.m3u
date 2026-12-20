@@ -27,8 +27,6 @@ http://221.7.49.226:50085/tsfile/live/0016_2.m3u8?key=txiptv&playlive=1&authid=0
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1 tvg-name="中天新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/中天新闻1.png" group-title="台湾频道",中天新闻
 http://dev.sugonedu.com:8081/live/999ztxw.m3u8
-#EXTINF:-1 tvg-name="东森新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/东森新闻1.png" group-title="台湾频道",东森新闻
-https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
 #EXTINF:-1 tvg-name="非凡新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/寰宇新聞台灣台1.png" group-title="台湾频道",非凡新闻
 http://167.88.62.43:64018/0.ts
 #EXTINF:-1 tvg-name="非凡新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/寰宇新聞台灣台1.png" group-title="台湾频道",非凡新闻
