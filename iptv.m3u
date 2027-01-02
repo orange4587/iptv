@@ -314,9 +314,9 @@ http://104.166.141.237/pull-f5.flive.douyincdn.com/live/1c7ce9f113858a0dfa9ccd66
 http://104.166.141.237/pull-f5.flive.douyincdn.com/live/131ff1e5f3d7a16281db3aa2551f1298.flv
 #EXTINF:-1 tvg-name="松视4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视4台1.png" group-title="私密频道",松视4
 http://104.166.141.237/pull-f5.flive.douyincdn.com/live/1a99c96d68e62c5fa6907d5f8e994d68.flv
-#EXTINF:-1 tvg-name="惊艳" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/惊艳台1.png" group-title="私密频道",惊艳
+#EXTINF:-1 tvg-name="惊艳台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/惊艳台1.png" group-title="私密频道",惊艳台
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
-#EXTINF:-1 tvg-name="潘多拉" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/潘多拉完美台1.png" group-title="私密频道",潘多拉
+#EXTINF:-1 tvg-name="潘多拉perfect" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/潘多拉完美台1.png" group-title="私密频道",潘多拉perfect
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
 #EXTINF:-1 tvg-name="彩虹E台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/彩虹E台1.png" group-title="私密频道",彩虹E台
 http://104.166.141.237/pull-f5.flive.douyincdn.com/live/17705a6d313326128be8f2e0642949f7.flv
@@ -326,8 +326,6 @@ http://104.166.141.237/pull-f5.flive.douyincdn.com/live/f76690810bd3c4dc208b8a64
 http://104.166.141.237/pull-f5.flive.douyincdn.com/live/0a22ef4a9a69f09de3356fe28bf1265e.flv
 #EXTINF:-1 tvg-name="潘多拉Pink" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/潘多拉完美台1.png" group-title="私密频道",潘多拉Pink
 http://104.166.141.237/pull-f5.flive.douyincdn.com/live/e98405eca0d68dacf14b8fe34ef04dd2.flv
-#EXTINF:-1 tvg-name="惊艳台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/惊艳台1.png" group-title="私密频道",惊艳台
-http://104.166.141.237/pull-f5.flive.douyincdn.com/live/f9450c2c09edae5fa1451094be10f5b3.flv
 #EXTINF:-1 tvg-name="Hot" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视1台1.png" group-title="私密频道",Hot
 http://104.166.141.237/pull-f5.flive.douyincdn.com/live/10b18e7d41c68dfd72ac774931320a6d.flv
 #EXTINF:-1 tvg-name="Hi play" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/orange4587/iptv/main/logo/松视2台1.png" group-title="私密频道",Hi play
